@@ -5,7 +5,7 @@ const ProfilePage = () => {
   const [name, setName] = useState("Prem");
   const [email, setEmail] = useState("prem@gmail.com");
   useEffect(() => {
-    const storedUser = localStorage.getItem("reactInternship");
+    const storedUser = localStorage.getItem("reactAssignment");
 
     if (storedUser) {
       const parsedUser = JSON.parse(storedUser);

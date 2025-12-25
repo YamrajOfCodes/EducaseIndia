@@ -12,7 +12,7 @@ const SignupPage = () => {
       email,
       password,
     };
-    localStorage.setItem("reactInternship", JSON.stringify(userData));
+    localStorage.setItem("reactAssignment", JSON.stringify(userData));
 
     setTimeout(() => {
       navigate("/profile");

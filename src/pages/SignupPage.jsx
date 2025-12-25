@@ -26,7 +26,7 @@ const SignupPage = () => {
       companyName,
       isAgency,
     };
-    localStorage.setItem("reactInternship", JSON.stringify(userData));
+    localStorage.setItem("reactAssignment", JSON.stringify(userData));
     setTimeout(() => {
       navigate("/profile");
     }, 300);
